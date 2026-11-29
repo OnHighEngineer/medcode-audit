@@ -21,17 +21,15 @@ Spec first, failing tests next, then code. Never edit committed tests to make th
 
 A session that skips the end steps leaves the next session blind. Treat it as not done.
 
-## Latest completed feature: day 46 (2026-11-28)
-Repo metadata + README import pins (tests-only day). 475 passing tests
-(471 carried + 4 new, all frozen; no existing test touched) on Python
-3.10.12 and 3.11.18. tests/test_repo_metadata.py pins: requires-python
-matching the CI matrix (the 2026-11-14 by-hand fix), CI running pytest
-on push/PR to main, pyproject pointing pytest at src/ and tests/ (the
-README's run-from-root instruction), and every `from medcode_audit...`
-import name in the README snippets still existing. Each pin was proven
-sensitive locally (a bumped floor or a misspelled README import goes
-red, then green after restore); all four hold, so no document or
-implementation changed. The procedure vocabulary branch (items 23/24,
-spec 021 reserved) is ON HOLD awaiting an owner decision; do not prep
-it.
-Next: read the day-47 plan.
+## Latest completed feature: day 47 (2026-11-29)
+Doc and plan reference pins (tests-only day). 478 passing tests (475
+carried + 3 new, all frozen; no existing test touched) on Python
+3.10.12 and 3.11.18. tests/test_docs_paths.py pins: every day plan
+linked in the plans index, every index link resolving to an existing
+plan, and every backticked repo path in the README existing. Each pin
+was proven sensitive locally (an unlinked plan file or a corrupted
+README path goes red, then green after restore); all three hold, so no
+document or implementation changed. The procedure vocabulary branch
+(items 23/24, spec 021 reserved) is ON HOLD awaiting an owner decision;
+do not prep it.
+Next: read the day-48 plan (week-8 consistency read).
