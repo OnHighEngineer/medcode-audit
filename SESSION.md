@@ -7,28 +7,18 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-11-30: Week-8 consistency read, clean, and the canonical review sheet is pinned
+### 2026-12-01: The label review guide matches the shipped tooling
 
-The weekly decision-log-vs-flow-vs-specs read found no drift: every
-flow layer cites a spec that exists (021 reserved, uncited), the week-8
-layers cite inline, and every README claim was re-verified by running
-the commands - demo flags, all nine self-check lanes, --list/--only,
-and the spec-040 review command on the committed sheet. The read is
-notable for what the pins now cover: the days-44/46/47 pins (README
-tally, snapshot filenames, metadata/CI claims, import names, backticked
-paths, plans index) already lock the mechanical half, so the by-hand
-read is down to spec-prose semantics and plan freshness.
-
-New pins: `tests/test_review_sheet_fixture.py` pins the committed
-day-06 label-review sheet, the input to milestone 6. Three invariants:
-the sheet validates; every row traces to a committed case (gold rows
-match a case gold code/quote with the quote verbatim in the note,
-control rows only on empty-gold cases); and the canonical sample stays
-blank - every reviewer_mark None, so marks can only land on a copy.
-All three held before the tests existed (by-hand day-3 provenance doc);
-a planted mark was proven red locally, then green after restore.
-Tests-only day, 481 tests green on 3.10/3.11. Next consistency read
-due around Dec 7.
+Docs-only day. docs/reviews/label-review-guide.md, untouched since day
+7, now reflects what shipped after it: the committed sheet is a pinned
+blank canonical sample (day 48), so the guide tells the reviewer to
+mark a working copy instead of the committed file (the old text would
+have turned CI red); and the day-45 spec-040 command replaces the
+write-Python tally snippet, which was that spec's stated motivation.
+The full marked-copy workflow (copy, mark, summarize) was verified
+live. The morning sweep of the review, demo, self-check and cost
+surfaces found no genuine code gap, so no code shipped rather than a
+manufactured item. Suite unchanged: 481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -76,15 +66,16 @@ from prose-hunt to spot-check.
   Do not prep it; if it resumes, spec 021.
 - Expected eval numbers: expected, not a result, until the milestone-6
   human label review on 100% of a cohort (setup ready; the canonical
-  blank sheet's provenance is pinned; day-04 review report plus the
-  spec-040 summary command stand ready).
+  blank sheet's provenance is pinned; the review guide, the day-04
+  review report and the spec-040 summary command stand ready).
 - Coverage axis: v10 coverage UP on notes with real medications via the
   rubric-cue fix (029e). Coverage weight stays 1 until v10 n grows.
 - Real-data sourcing and eval-on-branch stay manual; cost metrics,
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 49 (Dec 1): plan at `docs/plans/2026-12-01-day-49-plan.md` -
-  small code from repo gaps (pin well nearly dry; prefer a real
-  reviewer-facing affordance) + closeout docs.
+- Day 50 (Dec 2): plan at `docs/plans/2026-12-02-day-50-plan.md` -
+  docs sweep of docs/reviews/*.md against shipped behavior (the guide
+  drift found today suggests the other review docs deserve the same
+  read) + small code only if a genuine gap appears + closeout docs.
 - Then: milestone 6 review once access/process allows.
