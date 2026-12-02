@@ -7,18 +7,12 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-01: The label review guide matches the shipped tooling
-
-Docs-only day. docs/reviews/label-review-guide.md, untouched since day
-7, now reflects what shipped after it: the committed sheet is a pinned
-blank canonical sample (day 48), so the guide tells the reviewer to
-mark a working copy instead of the committed file (the old text would
-have turned CI red); and the day-45 spec-040 command replaces the
-write-Python tally snippet, which was that spec's stated motivation.
-The full marked-copy workflow (copy, mark, summarize) was verified
-live. The morning sweep of the review, demo, self-check and cost
-surfaces found no genuine code gap, so no code shipped rather than a
-manufactured item. Suite unchanged: 481 tests green on 3.10/3.11.
+### 2026-12-02: docs/reviews sweep, clean
+Docs-only day. Every reproducible claim in docs/reviews was checked live:
+day-03 provenance snippet reproduces all 37 gold cases (50 cases load),
+day-32 cost values match `demo --cost`, quoted commands in the day-32/34/36
+reviews run, and the self-check passes all nine lanes. Week reviews are dated
+snapshots, left as history. No drift, no code. 481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -74,8 +68,6 @@ from prose-hunt to spot-check.
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 50 (Dec 2): plan at `docs/plans/2026-12-02-day-50-plan.md` -
-  docs sweep of docs/reviews/*.md against shipped behavior (the guide
-  drift found today suggests the other review docs deserve the same
-  read) + small code only if a genuine gap appears + closeout docs.
+- Day 51 (Dec 3): plan at `docs/plans/2026-12-03-day-51-plan.md` - small code
+  only if a genuine gap appears; weekly consistency read ~Dec 7.
 - Then: milestone 6 review once access/process allows.
