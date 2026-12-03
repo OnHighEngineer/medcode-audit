@@ -7,12 +7,16 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-02: docs/reviews sweep, clean
-Docs-only day. Every reproducible claim in docs/reviews was checked live:
-day-03 provenance snippet reproduces all 37 gold cases (50 cases load),
-day-32 cost values match `demo --cost`, quoted commands in the day-32/34/36
-reviews run, and the self-check passes all nine lanes. Week reviews are dated
-snapshots, left as history. No drift, no code. 481 tests green on 3.10/3.11.
+### 2026-12-03: reviewer-surface sweep, clean
+Quiet docs day. The reviewer-facing surfaces were exercised live and all
+behave as documented: the self-check passes all nine lanes, the spec-040
+review command tallies the canonical day-06 sheet (12 rows, all unreviewed,
+provisional banner up), `demo --cost` and `--seed` in both flag forms print
+the seeded report, the plans index links every day plan, and the README's
+481-test count is accurate. The one wrinkle found - the review command
+prints a Python traceback on a missing sheet path - is the spec-040
+contract itself (argument and file errors raise ValueError, pinned by
+tests), not drift, so no code shipped. 481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -68,6 +72,6 @@ from prose-hunt to spot-check.
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 51 (Dec 3): plan at `docs/plans/2026-12-03-day-51-plan.md` - small code
+- Day 52 (Dec 4): plan at `docs/plans/2026-12-04-day-52-plan.md` - small code
   only if a genuine gap appears; weekly consistency read ~Dec 7.
 - Then: milestone 6 review once access/process allows.
