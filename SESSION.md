@@ -7,16 +7,17 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-03: reviewer-surface sweep, clean
-Quiet docs day. The reviewer-facing surfaces were exercised live and all
-behave as documented: the self-check passes all nine lanes, the spec-040
-review command tallies the canonical day-06 sheet (12 rows, all unreviewed,
-provisional banner up), `demo --cost` and `--seed` in both flag forms print
-the seeded report, the plans index links every day plan, and the README's
-481-test count is accurate. The one wrinkle found - the review command
-prints a Python traceback on a missing sheet path - is the spec-040
-contract itself (argument and file errors raise ValueError, pinned by
-tests), not drift, so no code shipped. 481 tests green on 3.10/3.11.
+### 2026-12-04: remaining demo flags and flow citations swept, clean
+Quiet docs day. The surfaces not covered by the day-51 pass were checked
+live: the self-check passes all nine lanes, `demo --cost-by-type` prints
+the per-type cost block, and every spec number cited in flow.md resolves
+to a file in docs/specs/ (021 stays reserved and uncited while the
+procedure-vocabulary direction is on hold). One future-hygiene item
+surfaced: pytest emits a PytestRemovedIn10Warning for a zip passed to
+parametrize in the day-3 assertion gold-set tests; fixing it means
+editing a frozen test file, which needs an approved repin, so it is
+recorded in the decision log and left alone until pytest 10 is actually
+near. No code shipped. 481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -72,6 +73,6 @@ from prose-hunt to spot-check.
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 52 (Dec 4): plan at `docs/plans/2026-12-04-day-52-plan.md` - small code
+- Day 53 (Dec 5): plan at `docs/plans/2026-12-05-day-53-plan.md` - small code
   only if a genuine gap appears; weekly consistency read ~Dec 7.
 - Then: milestone 6 review once access/process allows.
