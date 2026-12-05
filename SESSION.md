@@ -7,17 +7,15 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-04: remaining demo flags and flow citations swept, clean
-Quiet docs day. The surfaces not covered by the day-51 pass were checked
-live: the self-check passes all nine lanes, `demo --cost-by-type` prints
-the per-type cost block, and every spec number cited in flow.md resolves
-to a file in docs/specs/ (021 stays reserved and uncited while the
-procedure-vocabulary direction is on hold). One future-hygiene item
-surfaced: pytest emits a PytestRemovedIn10Warning for a zip passed to
-parametrize in the day-3 assertion gold-set tests; fixing it means
-editing a frozen test file, which needs an approved repin, so it is
-recorded in the decision log and left alone until pytest 10 is actually
-near. No code shipped. 481 tests green on 3.10/3.11.
+### 2026-12-05: interview write-up counts fixed (395 -> 481 tests, 31 -> 53 days)
+Docs day with a real fix. Sweeping the docs the earlier passes did not
+cover turned up drift in docs/interview-writeup.md: its engineering-process
+paragraph still said 395 tests and 31 days of consecutive commits, while
+the repo has 481 tests and today is day 53. The write-up is a living doc
+(it opens by saying every claim traces to decision-log.md, present tense,
+no as-of date), so the stale numbers were a genuine reviewer-facing gap,
+not a dated snapshot. Both counts updated; every other claim re-read and
+still accurate. No code shipped. 481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -73,6 +71,6 @@ from prose-hunt to spot-check.
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 53 (Dec 5): plan at `docs/plans/2026-12-05-day-53-plan.md` - small code
+- Day 54 (Dec 6): plan at `docs/plans/2026-12-06-day-54-plan.md` - small code
   only if a genuine gap appears; weekly consistency read ~Dec 7.
 - Then: milestone 6 review once access/process allows.
