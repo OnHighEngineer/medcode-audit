@@ -7,13 +7,14 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-08: quiet day; self-check flag forms and HTML regeneration verified
-Quiet docs day. Today's spot-checks covered the surfaces not exercised in
-the last two days: the self-check's `--only` comma form (baseline,llm_cost)
-and `--only=` equals form (demo_html) both re-check exactly the named
-lanes, and `demo --html --seed 2` regenerates the committed day-29 HTML
-report byte-identically (git status clean after the run). No drift, no
-gap, no code shipped. 481 tests green on 3.10/3.11.
+### 2026-12-09: quiet day; milestone-6 marked-copy tally path re-verified
+Quiet docs day. Re-ran the label-review workflow the day-49 guide
+describes, end to end on a throwaway copy: cp the canonical day-06 sheet,
+mark two rows (one agree, one disagree with a note), run the spec-040
+command. The summary counts reviewed 2 / unreviewed 10 / agree 1 /
+disagree 1 and lists the disagreement with its reviewer note; the
+committed sheet stays blank and the clone stays clean. No drift, no gap,
+no code shipped. 481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -69,6 +70,6 @@ from prose-hunt to spot-check.
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 57 (Dec 9): plan at `docs/plans/2026-12-09-day-57-plan.md` - small code
+- Day 58 (Dec 10): plan at `docs/plans/2026-12-10-day-58-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 13.
 - Then: milestone 6 review once access/process allows.
