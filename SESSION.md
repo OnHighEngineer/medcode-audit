@@ -7,14 +7,15 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-09: quiet day; milestone-6 marked-copy tally path re-verified
-Quiet docs day. Re-ran the label-review workflow the day-49 guide
-describes, end to end on a throwaway copy: cp the canonical day-06 sheet,
-mark two rows (one agree, one disagree with a note), run the spec-040
-command. The summary counts reviewed 2 / unreviewed 10 / agree 1 /
-disagree 1 and lists the disagreement with its reviewer note; the
-committed sheet stays blank and the clone stays clean. No drift, no gap,
-no code shipped. 481 tests green on 3.10/3.11.
+### 2026-12-10: quiet day; note-file and module-coverage checks clean
+Quiet docs day. Two structural claims nothing had checked: every case_id
+in the canonical review sheet resolves to a note file at
+data/synthetic/<case_id>.json (the path the day-49 guide sends a reviewer
+to; all 12 resolve), and every shipped module is referenced by at least
+one test (icd10_table is a data module with no test of its own, but all
+three of its importers - code_lookup, injector, upcoding - are tested,
+which is how its table is exercised). No drift, no gap, no code shipped.
+481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -70,6 +71,6 @@ from prose-hunt to spot-check.
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 58 (Dec 10): plan at `docs/plans/2026-12-10-day-58-plan.md` - small code
+- Day 59 (Dec 11): plan at `docs/plans/2026-12-11-day-59-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 13.
 - Then: milestone 6 review once access/process allows.
