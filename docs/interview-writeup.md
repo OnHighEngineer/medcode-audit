@@ -84,7 +84,7 @@ Spec-driven: every feature has a spec under docs/specs/, a daily plan
 under docs/plans/, and dated decision-log entries recording what was
 rejected and why. Fresh session per feature; SESSION.md, decision-log.md
 and flow.md rebuild context. 481 tests, green on Python 3.10.12 and
-3.11, CI-enforced on every push. Commits every day since 2026-10-13.
+3.11, CI-enforced on every push. Commits on nearly every day since 2026-10-13.
 
 ## If I had two more weeks
 Finish the label review (milestone 6) so counts can lose the PROVISIONAL

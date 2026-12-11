@@ -7,15 +7,19 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-10: quiet day; note-file and module-coverage checks clean
-Quiet docs day. Two structural claims nothing had checked: every case_id
-in the canonical review sheet resolves to a note file at
-data/synthetic/<case_id>.json (the path the day-49 guide sends a reviewer
-to; all 12 resolve), and every shipped module is referenced by at least
-one test (icd10_table is a data module with no test of its own, but all
-three of its importers - code_lookup, injector, upcoding - are tested,
-which is how its table is exercised). No drift, no gap, no code shipped.
-481 tests green on 3.10/3.11.
+### 2026-12-11: two false build claims fixed (README "30 days", write-up "every day")
+Docs day with two real fixes. A from-scratch reviewer walkthrough (fresh
+clone, clean venv, README order) turned up the README's front line still
+saying "Built in 30 days" - written at the initial scaffold on 2026-10-13
+and never updated, while the repo is at day 59. Then, checking that a
+durable replacement would be true, git log showed commits on 56 of the 59
+calendar days: three consecutive days (2026-11-05..07) have none, so the
+interview write-up's "commits every day since 2026-10-13" - which I wrote
+on day 54 as the durable fix - was itself false. Both now read "nearly
+every day since 2026-10-13", which is accurate and carries no count that
+churns. The walkthrough itself passed end to end (pytest, demo, --cost,
+--html, nine lanes, review command) and left the clone clean. 481 tests
+green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -71,6 +75,6 @@ from prose-hunt to spot-check.
   failure analysis and backlog creation stay manual.
 
 ## Next
-- Day 59 (Dec 11): plan at `docs/plans/2026-12-11-day-59-plan.md` - small code
+- Day 60 (Dec 12): plan at `docs/plans/2026-12-12-day-60-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 13.
 - Then: milestone 6 review once access/process allows.
