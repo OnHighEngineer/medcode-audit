@@ -7,22 +7,20 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-13: prose-vs-code sweep clean; no LICENSE, flagged to the owner
-Follow-up to the day-59/60 corrections, done mechanically instead of by eye:
-every backticked flag and function call in README, flow.md, AGENTS.md,
-SESSION.md, the interview write-up, all 41 specs and every review doc was
-checked against the source - six real CLI flags, every referenced function
-defined, and only three unknown tokens, each legitimate (a git `--format`
-example in AGENTS.md, spec 039's rejected `--cases` non-goal, and the
-injected `clock()` parameter in spec 018, which is real). A keyword scan for
-feature words that would need code (cache, configurator, taxonomy, rubric,
-golden, dashboard, endpoint, queue, scheduler, auth, parser) now hits only
-this file's own correction narrative. flow.md's remaining counts (13 cases at
-day 2, gen-004..013, syn-001..003, 37 gold, 50 total) reproduce, and
-AGENTS.md's `.githooks` guard exists and enforces the co-author and identity
-rules it states. One gap is real and is not the builder's to decide: the repo
-has no LICENSE file, so it is all-rights-reserved by default - flagged to
-main for the owner. 481 tests green on 3.10/3.11.
+### 2026-12-14: mutation audit - the suite catches real breakage
+Quiet docs day spent answering a reviewer's fair question: are the 481 tests
+load-bearing or decorative? Twelve hand mutations across twelve modules, each
+a single semantic change, every one turned the suite red - evidence accepted
+any quote (52 failures), upcoding rank comparison flipped (6), review marks
+swapped (3), PROVISIONAL banner dropped (11), deferred error type enabled
+(31), runner marking everything caught (4), HTML escaping removed (3), lookup
+defaulting instead of failing closed (2), token count off by one (16), the
+synthetic-flag check disabled (5), the self-check always matching (1), and
+the demo seed changed (14). Restoring each mutation returned 481 green. Also
+checked and found sound: no test function lacks an assertion or a raises
+check, `pip install -e .` works from a clean venv, and the installed package
+runs demo and the self-check from outside the repo. No code shipped. 481
+tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -73,6 +71,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 62 (Dec 14): plan at `docs/plans/2026-12-14-day-62-plan.md` - small code
+- Day 63 (Dec 15): plan at `docs/plans/2026-12-15-day-63-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 19.
 - Then: milestone 6 review once access/process allows.
