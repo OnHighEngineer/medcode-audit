@@ -7,20 +7,20 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-14: mutation audit - the suite catches real breakage
-Quiet docs day spent answering a reviewer's fair question: are the 481 tests
-load-bearing or decorative? Twelve hand mutations across twelve modules, each
-a single semantic change, every one turned the suite red - evidence accepted
-any quote (52 failures), upcoding rank comparison flipped (6), review marks
-swapped (3), PROVISIONAL banner dropped (11), deferred error type enabled
-(31), runner marking everything caught (4), HTML escaping removed (3), lookup
-defaulting instead of failing closed (2), token count off by one (16), the
-synthetic-flag check disabled (5), the self-check always matching (1), and
-the demo seed changed (14). Restoring each mutation returned 481 green. Also
-checked and found sound: no test function lacks an assertion or a raises
-check, `pip install -e .` works from a clean venv, and the installed package
-runs demo and the self-check from outside the repo. No code shipped. 481
-tests green on 3.10/3.11.
+### 2026-12-15: visual check of the two surfaces a reviewer sees first
+Quiet docs day. Rendered the committed HTML report in headless Chrome at
+desktop (1280px) and narrow (390px) widths and looked at both: the
+provisional banner, the runner-summary block and the failure-analysis block
+all render, long lines scroll inside the block on desktop and wrap below
+40em (spec 027's media query doing its job), nothing clipped or unreachable.
+Then opened the repo page itself in the browser: the README renders
+correctly - heading, prose, inline code, fenced block with highlighting and
+a copy button, section headings - and the latest commit and file list are
+current. One presentation gap found and reported rather than changed: the
+repo has no About description or topics ("No description, website, or topics
+provided"), which is the first thing a visitor reads. Like the missing
+LICENSE, that is the owner's call. No code shipped. 481 tests green on
+3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -71,6 +71,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 63 (Dec 15): plan at `docs/plans/2026-12-15-day-63-plan.md` - small code
+- Day 64 (Dec 16): plan at `docs/plans/2026-12-16-day-64-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 19.
 - Then: milestone 6 review once access/process allows.

@@ -67,3 +67,4 @@ points at the latest. Older plans stay for the reasoning trail.
 - [2026-12-13-day-61-plan.md](2026-12-13-day-61-plan.md)
 - [2026-12-14-day-62-plan.md](2026-12-14-day-62-plan.md)
 - [2026-12-15-day-63-plan.md](2026-12-15-day-63-plan.md)
+- [2026-12-16-day-64-plan.md](2026-12-16-day-64-plan.md)
