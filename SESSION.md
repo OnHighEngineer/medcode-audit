@@ -7,15 +7,15 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-16: quiet day; all nine lanes and the review command re-run clean
-Quiet docs day. Re-ran the self-check (all nine lanes OK, which byte-pins
-the day-27 demo output and the day-29 HTML) and the spec-040 review command
-on the canonical day-06 sheet (12 rows, all unreviewed, provisional banner).
-No drift, no gap, no code shipped - three days of verification (mutation
-audit day 62, visual check day 63, this) have not turned up a code
-deficiency, and the two open items are owner decisions, not code: the repo
-has no LICENSE, and its About panel has no description or topics. 481 tests
-green on 3.10/3.11.
+### 2026-12-17: quiet day; no dead public surface
+Quiet docs day. Checked the one structural question the earlier sweeps did not
+cover: is any public function in src/medcode_audit defined but unreachable?
+Parsed every module, collected the public functions, and looked each one up
+across the source, the tests and the docs - zero are unreferenced, so the
+module surface is all live code reached from a test, another module or a
+documented example. With that, the day's verification is: 481 tests green on
+both versions, the nine self-check lanes, and a clean, fully-referenced
+public surface. No code shipped. 481 tests green on 3.10/3.11.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -66,6 +66,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 65 (Dec 17): plan at `docs/plans/2026-12-17-day-65-plan.md` - small code
+- Day 66 (Dec 18): plan at `docs/plans/2026-12-18-day-66-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 19.
 - Then: milestone 6 review once access/process allows.
