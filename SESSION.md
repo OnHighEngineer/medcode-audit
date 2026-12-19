@@ -9,13 +9,14 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ### 2026-12-19: the suite runs on Python 3.12, 3.13 and 3.14 as well
 Quiet day with one useful answer: does this run on a modern Python, or only on
-the two versions CI pins? Installed 3.13.18 and 3.14.10 alongside the existing
-3.10.12 and 3.11.18 and ran everything on each: 481 tests pass on all four,
-and on 3.14 the demo with --cost, the nine self-check lanes and the spec-040
-review command all work too. So a reviewer on a current interpreter is fine;
-CI keeps its pinned matrix, and the README now says the extra versions were
-checked by hand on this date. No code shipped. 481 tests green on 3.10.12,
-3.11.18, 3.13.18 and 3.14.10.
+the two versions CI pins? Ran the suite on 3.13.18 and 3.14.10 (built with uv)
+alongside the existing 3.10.12 and 3.11.18, then on 3.12.16 when main queried
+the wording: 481 tests pass on all five, and on 3.14 the demo with --cost, the
+nine self-check lanes and the spec-040 review command work too. Order matters
+for the record: the README line and the commit subject named 3.12 before it
+had actually been run; it passed minutes later, so the wording is true as of
+today but was premature at commit time. CI keeps its pinned matrix. 481 tests
+green on 3.10.12, 3.11.18, 3.12.16, 3.13.18 and 3.14.10.
 
 ## Works today (CLI, offline, no live LLM)
 
