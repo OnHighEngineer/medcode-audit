@@ -13,7 +13,7 @@ All fixtures in git are SYNTHETIC and labelled as such. No real data, no restric
 See `AGENTS.md`.
 
 ## Run the tests
-Requires Python 3.10.12+. CI runs the suite on Python 3.10.12 and 3.11 on every push. Install pytest, then run `python -m pytest -q`.
+Requires Python 3.10.12+. CI runs the suite on Python 3.10.12 and 3.11 on every push. Install pytest, then run `python -m pytest -q`. The suite also passes on 3.12, 3.13 and 3.14 (checked by hand on 2026-12-19).
 
 ## Generate synthetic cases (day 2)
 From the repository root:

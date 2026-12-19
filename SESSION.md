@@ -7,21 +7,15 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-18: week-11 consistency read - clean, two stale plan references noted
-Weekly read, mechanical where it can be. Every backticked function and flag in
-all 67 plans, the specs, the reviews, README, flow, SESSION, AGENTS and the
-interview write-up resolves to real code or is dated plan prose; every spec
-cited in flow.md and README exists (SESSION cites 021, which is the reserved
-vocabulary spec and deliberately absent); all 67 plans are linked from the
-index and none of those links is broken; the README's headline tally still
-matches a live demo run line for line; 50 cases, 37 gold scenarios and all
-nine lanes reproduce. The day-59/60/61 corrections are still in place and no
-fiction words have crept back. The only dangling references are two dated
-plans (day 40 and day 41) that proposed review artifacts - day-39-self-check
-and day-41-drift-demo - which were never created because the work that landed
-those days went to specs 037/038 instead. Plans are records of intent, so they
-stay as written; the decision log is the record of what shipped. No code
-shipped. 481 tests green on 3.10/3.11.
+### 2026-12-19: the suite runs on Python 3.12, 3.13 and 3.14 as well
+Quiet day with one useful answer: does this run on a modern Python, or only on
+the two versions CI pins? Installed 3.13.18 and 3.14.10 alongside the existing
+3.10.12 and 3.11.18 and ran everything on each: 481 tests pass on all four,
+and on 3.14 the demo with --cost, the nine self-check lanes and the spec-040
+review command all work too. So a reviewer on a current interpreter is fine;
+CI keeps its pinned matrix, and the README now says the extra versions were
+checked by hand on this date. No code shipped. 481 tests green on 3.10.12,
+3.11.18, 3.13.18 and 3.14.10.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -72,6 +66,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 67 (Dec 19): plan at `docs/plans/2026-12-19-day-67-plan.md` - small code
+- Day 68 (Dec 20): plan at `docs/plans/2026-12-20-day-68-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 25.
 - Then: milestone 6 review once access/process allows.
