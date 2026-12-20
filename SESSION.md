@@ -7,16 +7,18 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-19: the suite runs on Python 3.12, 3.13 and 3.14 as well
-Quiet day with one useful answer: does this run on a modern Python, or only on
-the two versions CI pins? Ran the suite on 3.13.18 and 3.14.10 (built with uv)
-alongside the existing 3.10.12 and 3.11.18, then on 3.12.16 when main queried
-the wording: 481 tests pass on all five, and on 3.14 the demo with --cost, the
-nine self-check lanes and the spec-040 review command work too. Order matters
-for the record: the README line and the commit subject named 3.12 before it
-had actually been run; it passed minutes later, so the wording is true as of
-today but was premature at commit time. CI keeps its pinned matrix. 481 tests
-green on 3.10.12, 3.11.18, 3.12.16, 3.13.18 and 3.14.10.
+### 2026-12-20: the review sheet's stratification is pinned
+Tests-only day, the first new pin since day 48. The label review guide tells a
+reviewer the sheet holds "12 rows, one per gold label, two cases from each
+support stratum" - the property that makes the milestone-6 sample
+representative - and nothing checked it. A new test file now pins three
+things against the committed cases: the sheet has 12 rows, every stratum in
+the corpus appears in it, and each stratum contributes exactly two distinct
+cases. Proven sensitive both ways in a scratch copy: dropping a row fails the
+row count and the stratum count, and moving one row's case into a stratum that
+already has two fails the stratum count; restoring returns green. The test
+count rose from 481 to 484, so the README, the write-up and this file now say
+484. 484 tests green on 3.10.12 and 3.11.18.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -42,7 +44,7 @@ snapshots (032) and artifact lanes (034), with `--only` (035, comma form
 SHEET.json` (040) tallies a marked label-review sheet. Lane cost accounting
 is 028 and per-type cost 030.
 
-Guarantees: 481 tests green on Python 3.10.12 and 3.11; CI runs pytest on
+Guarantees: 484 tests green on Python 3.10.12 and 3.11; CI runs pytest on
 every push and pull request to main, on both versions. Tests pin the README
 headline tally and snapshot names, the spec-index import names and
 backticked paths, the plans-index links, the repo metadata and CI claims,
@@ -67,6 +69,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 68 (Dec 20): plan at `docs/plans/2026-12-20-day-68-plan.md` - small code
+- Day 69 (Dec 21): plan at `docs/plans/2026-12-21-day-69-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 25.
 - Then: milestone 6 review once access/process allows.

@@ -120,7 +120,7 @@ CI enforces it on Python 3.10.12 and 3.11 on every push. Lanes:
 
 The same report renders as one self-contained HTML page (spec 025),
 readable on phone-width screens (spec 027): no JavaScript, no external
-assets, every report string escaped. 481 tests, green on both Python
+assets, every report string escaped. 484 tests, green on both Python
 versions (see SESSION.md).
 
 Every lane is offline: canned transports only, no provider, no key, no
