@@ -7,18 +7,17 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-20: the review sheet's stratification is pinned
-Tests-only day, the first new pin since day 48. The label review guide tells a
-reviewer the sheet holds "12 rows, one per gold label, two cases from each
-support stratum" - the property that makes the milestone-6 sample
-representative - and nothing checked it. A new test file now pins three
-things against the committed cases: the sheet has 12 rows, every stratum in
-the corpus appears in it, and each stratum contributes exactly two distinct
-cases. Proven sensitive both ways in a scratch copy: dropping a row fails the
-row count and the stratum count, and moving one row's case into a stratum that
-already has two fails the stratum count; restoring returns green. The test
-count rose from 481 to 484, so the README, the write-up and this file now say
-484. 484 tests green on 3.10.12 and 3.11.18.
+### 2026-12-21: the README now names the real verdict vocabulary
+Docs day with one real fix. The README's second paragraph described the
+output as "per code a verdict (correct / unsupported / wrong specificity)",
+but the code, spec 000, spec 005 and spec 007 all use SUPPORTED, UNSUPPORTED,
+WRONG_SPECIFICITY and MISSED - "correct" is not a verdict anywhere, and the
+fourth name was missing. The line now reads "per claimed code a verdict
+(SUPPORTED, UNSUPPORTED or WRONG_SPECIFICITY), the MISSED codes the note
+supports but the claim left out, and evidence spans from the chart". Checked
+the rest of the repo first: no other doc uses "correct" as a verdict, and the
+no-JavaScript / no-external-assets promise I suspected was unpinned turns out
+to be pinned in both HTML tests. 484 tests green on 3.10.12 and 3.11.18.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -69,6 +68,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 69 (Dec 21): plan at `docs/plans/2026-12-21-day-69-plan.md` - small code
+- Day 70 (Dec 22): plan at `docs/plans/2026-12-22-day-70-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 25.
 - Then: milestone 6 review once access/process allows.

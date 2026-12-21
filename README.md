@@ -2,7 +2,7 @@
 
 An agent that audits medical codes (ICD-10 first, CPT later) against chart evidence, so billing teams catch coding errors before claims go out and get denied.
 
-Input: a clinical note + the claimed codes. Output: per code a verdict (correct / unsupported / wrong specificity), missed codes, and evidence spans from the chart.
+Input: a clinical note + the claimed codes. Output: per claimed code a verdict (SUPPORTED, UNSUPPORTED or WRONG_SPECIFICITY), the MISSED codes the note supports but the claim left out, and evidence spans from the chart.
 
 Built spec-driven since 2026-10-13, with commits on nearly every day. See `docs/specs/`, `docs/plans/`, `SESSION.md`, `decision-log.md`, `flow.md`.
 
