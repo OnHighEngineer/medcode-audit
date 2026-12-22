@@ -44,3 +44,9 @@ The sheet is the evidence; the decision log is the authority.
 The sample is deterministic: `sample_cases(all_cases, size, seed)`. The checked-in
 sheet used `size=12, seed=42`. A larger sample (or a second seed) is a new sheet;
 regenerate, never hand-pick cases.
+
+A replacement sheet needs its own pins. `tests/test_review_sheet_strata.py`
+asserts the committed sheet has 12 rows and two distinct cases from each
+support stratum, so if you swap in a sheet of a different size or shape, update
+that test's `SHEET_ROWS` and `CASES_PER_STRATUM` constants in the same change.
+Otherwise CI fails on a deliberate edit and reads like drift.

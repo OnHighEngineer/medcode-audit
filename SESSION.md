@@ -7,17 +7,15 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-21: the README now names the real verdict vocabulary
-Docs day with one real fix. The README's second paragraph described the
-output as "per code a verdict (correct / unsupported / wrong specificity)",
-but the code, spec 000, spec 005 and spec 007 all use SUPPORTED, UNSUPPORTED,
-WRONG_SPECIFICITY and MISSED - "correct" is not a verdict anywhere, and the
-fourth name was missing. The line now reads "per claimed code a verdict
-(SUPPORTED, UNSUPPORTED or WRONG_SPECIFICITY), the MISSED codes the note
-supports but the claim left out, and evidence spans from the chart". Checked
-the rest of the repo first: no other doc uses "correct" as a verdict, and the
-no-JavaScript / no-external-assets promise I suspected was unpinned turns out
-to be pinned in both HTML tests. 484 tests green on 3.10.12 and 3.11.18.
+### 2026-12-22: the review guide now explains how to replace the pinned sample
+Docs day. The guide tells a maintainer that a larger sample is a new sheet,
+but since day 68 the committed sheet is pinned at 12 rows with two cases per
+stratum - so swapping in a bigger sample would turn CI red on a deliberate
+edit, with nothing saying why. The "Extending the sample" section now says so:
+replace the sheet and update `SHEET_ROWS` / `CASES_PER_STRATUM` in
+`tests/test_review_sheet_strata.py` in the same change. Also checked the five
+committed regression snapshots - every one is referenced by source or tests,
+so there is no dead artifact. 484 tests green on 3.10.12 and 3.11.18.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -68,6 +66,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 70 (Dec 22): plan at `docs/plans/2026-12-22-day-70-plan.md` - small code
+- Day 71 (Dec 23): plan at `docs/plans/2026-12-23-day-71-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 25.
 - Then: milestone 6 review once access/process allows.
