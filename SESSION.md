@@ -7,15 +7,16 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-22: the review guide now explains how to replace the pinned sample
-Docs day. The guide tells a maintainer that a larger sample is a new sheet,
-but since day 68 the committed sheet is pinned at 12 rows with two cases per
-stratum - so swapping in a bigger sample would turn CI red on a deliberate
-edit, with nothing saying why. The "Extending the sample" section now says so:
-replace the sheet and update `SHEET_ROWS` / `CASES_PER_STRATUM` in
-`tests/test_review_sheet_strata.py` in the same change. Also checked the five
-committed regression snapshots - every one is referenced by source or tests,
-so there is no dead artifact. 484 tests green on 3.10.12 and 3.11.18.
+### 2026-12-23: every constant the specs state matches the code
+Quiet day, one mechanical check nothing had run: do the specs' stated
+constants still hold? Extracted every `NAME = value` literal from all 41 spec
+files, evaluated it, and compared against the same name in the package - 10
+constants compared (VERDICTS, ERROR_TYPES, SHEET_VERSION, MARKS and the rest),
+zero mismatches, and no spec names a constant the code lacks. Also checked the
+vocabulary the specs lean on: all five eval lane names and all five error-type
+names in the code appear in the specs. After the README's verdict fix on day
+69, this closes the constant-vocabulary class the same way the prose sweep
+closed the sentence class. 484 tests green on 3.10.12 and 3.11.18.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -66,6 +67,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 71 (Dec 23): plan at `docs/plans/2026-12-23-day-71-plan.md` - small code
+- Day 72 (Dec 24): plan at `docs/plans/2026-12-24-day-72-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Dec 25.
 - Then: milestone 6 review once access/process allows.
