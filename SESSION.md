@@ -7,16 +7,18 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-23: every constant the specs state matches the code
-Quiet day, one mechanical check nothing had run: do the specs' stated
-constants still hold? Extracted every `NAME = value` literal from all 41 spec
-files, evaluated it, and compared against the same name in the package - 10
-constants compared (VERDICTS, ERROR_TYPES, SHEET_VERSION, MARKS and the rest),
-zero mismatches, and no spec names a constant the code lacks. Also checked the
-vocabulary the specs lean on: all five eval lane names and all five error-type
-names in the code appear in the specs. After the README's verdict fix on day
-69, this closes the constant-vocabulary class the same way the prose sweep
-closed the sentence class. 484 tests green on 3.10.12 and 3.11.18.
+### 2026-12-24: week-12 consistency read - clean
+Weekly read, all of it mechanical. Every backticked function and flag across
+the 73 plans, the 41 specs, the reviews, README, flow, SESSION, AGENTS and the
+interview write-up resolves to real code or dated plan prose; every spec cited
+in flow.md and README exists (SESSION's 021 is the reserved vocabulary spec);
+all 73 plans are linked from the index and no link is broken; the README's
+headline tally still matches a live demo run line for line; the count claims
+(484) agree across README, the write-up and SESSION; the review guide names
+the day-68 pin, so a maintainer replacing the sample knows what to update. The
+only dangling references remain the two dated plans from day 40/41 and the
+decision-log entries that quoted them - recorded on day 66 and left as
+written. No drift, no code. 484 tests green on 3.10.12 and 3.11.18.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -67,6 +69,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 72 (Dec 24): plan at `docs/plans/2026-12-24-day-72-plan.md` - small code
-  only if a genuine gap appears; next weekly consistency read ~Dec 25.
+- Day 73 (Dec 25): plan at `docs/plans/2026-12-25-day-73-plan.md` - small code
+  only if a genuine gap appears; next weekly consistency read ~Jan 1.
 - Then: milestone 6 review once access/process allows.
