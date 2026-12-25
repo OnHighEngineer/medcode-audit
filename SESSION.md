@@ -7,18 +7,16 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-24: week-12 consistency read - clean
-Weekly read, all of it mechanical. Every backticked function and flag across
-the 73 plans, the 41 specs, the reviews, README, flow, SESSION, AGENTS and the
-interview write-up resolves to real code or dated plan prose; every spec cited
-in flow.md and README exists (SESSION's 021 is the reserved vocabulary spec);
-all 73 plans are linked from the index and no link is broken; the README's
-headline tally still matches a live demo run line for line; the count claims
-(484) agree across README, the write-up and SESSION; the review guide names
-the day-68 pin, so a maintainer replacing the sample knows what to update. The
-only dangling references remain the two dated plans from day 40/41 and the
-decision-log entries that quoted them - recorded on day 66 and left as
-written. No drift, no code. 484 tests green on 3.10.12 and 3.11.18.
+### 2026-12-25: every committed snapshot is actually load-bearing
+Quiet day, one check with teeth: does the self-check catch a tampered
+snapshot, or are the five files in data/regression just decoration? In a
+scratch copy I changed one number (or added a key) inside each snapshot in
+turn and ran the self-check: all five exit 1 with a named drift, e.g.
+"baseline: DRIFT (1 problems) / tampered: expected present, absent in live",
+and restoring each file returns the lanes to OK. So the committed snapshots
+are what the lanes compare against - editing one cannot pass silently. That
+is the artifact-side counterpart of the day-62 code-mutation audit. No code
+shipped. 484 tests green on 3.10.12 and 3.11.18.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -69,6 +67,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 73 (Dec 25): plan at `docs/plans/2026-12-25-day-73-plan.md` - small code
+- Day 74 (Dec 26): plan at `docs/plans/2026-12-26-day-74-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Jan 1.
 - Then: milestone 6 review once access/process allows.
