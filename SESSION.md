@@ -7,16 +7,16 @@ the contract/spec trail in `docs/specs/`; the product story in
 
 ## Latest completed feature
 
-### 2026-12-25: every committed snapshot is actually load-bearing
-Quiet day, one check with teeth: does the self-check catch a tampered
-snapshot, or are the five files in data/regression just decoration? In a
-scratch copy I changed one number (or added a key) inside each snapshot in
-turn and ran the self-check: all five exit 1 with a named drift, e.g.
-"baseline: DRIFT (1 problems) / tampered: expected present, absent in live",
-and restoring each file returns the lanes to OK. So the committed snapshots
-are what the lanes compare against - editing one cannot pass silently. That
-is the artifact-side counterpart of the day-62 code-mutation audit. No code
-shipped. 484 tests green on 3.10.12 and 3.11.18.
+### 2026-12-26: the authorship rules hold across all 446 commits
+Quiet day, one check on the history itself. AGENTS.md requires every commit
+authored manjunath <manjuss0409@gmail.com>, no co-author trailers, and
+subject-only messages. Across all 446 commits: every author is that identity,
+zero Co-authored-by trailers, and no commit since 2026-11-13 carries a body -
+the 24 that do are all from 2026-10-14 to 2026-11-13, before the subject-only
+discipline was set. One cosmetic wart: "Add a --list flag to the self-check"
+was used twice as a subject. Nothing to fix - history is history - but the
+rules the repo states about its own commits are now verified rather than
+assumed. 484 tests green on 3.10.12 and 3.11.18.
 
 ## Works today (CLI, offline, no live LLM)
 
@@ -67,6 +67,6 @@ label review.
   stay manual.
 
 ## Next
-- Day 74 (Dec 26): plan at `docs/plans/2026-12-26-day-74-plan.md` - small code
+- Day 75 (Dec 27): plan at `docs/plans/2026-12-27-day-75-plan.md` - small code
   only if a genuine gap appears; next weekly consistency read ~Jan 1.
 - Then: milestone 6 review once access/process allows.
